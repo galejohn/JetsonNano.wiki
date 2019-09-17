@@ -1,0 +1,1 @@
+[DLI course - Getting Started With AI on Jetson Nano ](https://courses.nvidia.com/courses/course-v1:DLI+C-RX-02+V1/about)
